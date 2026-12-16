@@ -1,6 +1,6 @@
 # Awesome Dive
 
-**453** 个项目 · **12** 个分类 · **30** 个精选 · 快照 2026-12-16 UTC
+**455** 个项目 · **12** 个分类 · **30** 个精选 · 快照 2026-12-16 UTC
 
 [返回项目全景](README.md)
 
@@ -171,47 +171,48 @@
 
 ## 桌面替代实现
 
-独立实现语音、视觉和桌面操作 · 240 个项目
+独立实现语音、视觉和桌面操作 · 242 个项目
 
 | 项目 | 用途 | ★ | 语言 | 许可 | 最近推送 |
 | --- | --- | ---: | --- | --- | --- |
-| [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | 精选 · 通过语音和屏幕画面操作 Mac，可选择不同模型。与同名 Skydive 客户端是两个项目。 | 12,650 | Python | MIT | 2026-12-16 |
+| [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | 精选 · 通过语音和屏幕画面操作 Mac，可选择不同模型。与同名 Skydive 客户端是两个项目。 | 12,711 | Python | MIT | 2026-12-16 |
 | [Anil-matcha/open-skydive](https://github.com/Anil-matcha/open-skydive) | 用语音或打字引导 Mac 执行任务。 | 3,707 | Python | MIT | 2026-12-16 |
-| [saadkamal/opensky](https://github.com/saadkamal/opensky) | 精选 · 在 macOS、Windows 和 Linux 上用文字或语音分派桌面任务。 | 1,557 | JavaScript | MIT | 2026-12-16 |
+| [saadkamal/opensky](https://github.com/saadkamal/opensky) | 精选 · 在 macOS、Windows 和 Linux 上用文字或语音分派桌面任务。 | 1,564 | JavaScript | MIT | 2026-12-16 |
 | [milind-soni/tiptour-macos](https://github.com/milind-soni/tiptour-macos) | 为 macOS 提供实时语音控制。 | 770 | Swift | — | 2026-12-15 |
 | [icodehq/icode-dive](https://github.com/icodehq/icode-dive) | 在同一个语音入口使用桌面工具和编程助手。 | 463 | Go | Apache-2.0 | 2026-12-16 |
-| [EschatiaLabs/localdive](https://github.com/EschatiaLabs/localdive) | 精选 · 探索在本机完成语音、决策和电脑操作的工作流。 | 245 | Python | Apache-2.0 | 2026-12-16 |
+| [EschatiaLabs/localdive](https://github.com/EschatiaLabs/localdive) | 精选 · 探索在本机完成语音、决策和电脑操作的工作流。 | 246 | Python | Apache-2.0 | 2026-12-16 |
 | [lymvista/DeskDive](https://github.com/lymvista/DeskDive) | 轻量的跨平台 Rust 桌面助手。 | 219 | Rust | Apache-2.0 | 2026-12-16 |
-| [Valen-Team/open-skydive](https://github.com/Valen-Team/open-skydive) | 支持跨平台屏幕标注、语音控制和操作确认。 | 120 | JavaScript | Apache-2.0 | 2026-12-16 |
+| [Valen-Team/open-skydive](https://github.com/Valen-Team/open-skydive) | 支持跨平台屏幕标注、语音控制和操作确认。 | 122 | JavaScript | Apache-2.0 | 2026-12-16 |
 | [Steelman-Labs/open-skydive](https://github.com/Steelman-Labs/open-skydive) | 在 Mac 上将语音转成文字，再由助手规划并执行鼠标动作。 | 115 | Python | Apache-2.0 | 2026-12-15 |
 | [zicojiao/opendive](https://github.com/zicojiao/opendive) | macOS 上的独立实现。 | 110 | Swift | MIT | 2026-12-15 |
 | [TianyuCodings/NanoSkydive](https://github.com/TianyuCodings/NanoSkydive) | 精选 · 用精简的视觉控制循环演示如何操作桌面、网页或机械臂。 | 109 | Python | MIT | 2026-12-15 |
 | [castor639/airglide](https://github.com/castor639/airglide) | Airglide 桌面助手原型。 | 82 | Swift | MIT | 2026-12-16 |
 | [kendrekaran/freefall](https://github.com/kendrekaran/freefall) | 通过文字或语音实时操作 Mac。 | 55 | Swift | MIT | 2026-12-16 |
 | [nafisfaysal/OpenSkydive](https://github.com/nafisfaysal/OpenSkydive) | 使用语音和本地模型控制 Mac。 | 45 | Swift | MIT | 2026-12-16 |
-| [MiG-NJU/MiniSkydive](https://github.com/MiG-NJU/MiniSkydive) | 用语音发出指令并实时观察桌面操作的 MiniSkydive 项目。 | 35 | Swift | Apache-2.0 | 2026-12-16 |
+| [MiG-NJU/MiniSkydive](https://github.com/MiG-NJU/MiniSkydive) | 用语音发出指令并实时观察桌面操作的 MiniSkydive 项目。 | 36 | Swift | Apache-2.0 | 2026-12-16 |
+| [Abhishek764/opensky](https://github.com/Abhishek764/opensky) | 面向多个桌面系统的语音操作助手。 | 27 | Python | MIT | 2026-12-16 |
 | [weishuyue/SkydiveKit](https://github.com/weishuyue/SkydiveKit) | 用 Rust 与 Tauri 实验可打断的桌面交互。 | 27 | Rust | MIT | 2026-12-16 |
-| [Abhishek764/opensky](https://github.com/Abhishek764/opensky) | 面向多个桌面系统的语音操作助手。 | 26 | Python | MIT | 2026-12-16 |
 | [abuzar0013/spacedive](https://github.com/abuzar0013/spacedive) | 用实时语音驱动 Mac。 | 21 | Swift | MIT | 2026-12-15 |
 | [Nexting-ai/open-skydive](https://github.com/Nexting-ai/open-skydive) | 面向桌面任务的 Mac 应用，提供本地文字识别。 | 21 | Swift | MIT | 2026-12-16 |
 | [Rikinshah787/open-skydive](https://github.com/Rikinshah787/open-skydive) | 结合语音和屏幕视频控制桌面。 | 19 | Rust | Apache-2.0 | 2026-12-16 |
 | [ThinkFlowLab/openSkydive](https://github.com/ThinkFlowLab/openSkydive) | 支持文字、语音和 MCP 的跨平台桌面助手。 | 18 | Python | Apache-2.0 | 2026-12-16 |
 | [BOT-HARI-01/opendive](https://github.com/BOT-HARI-01/opendive) | 在桌面端使用语音和屏幕画面交互。 | 17 | TypeScript | MIT | 2026-12-16 |
 | [dandandujie/notype](https://github.com/dandandujie/notype) | 跨端语音和文本控制工具。 | 14 | Go | — | 2026-12-16 |
-| [Mars-CRM-Agent/OpenSkydive](https://github.com/Mars-CRM-Agent/OpenSkydive) | 通过意图描述委托后台操作。 | 12 | JavaScript | MIT | 2026-12-16 |
+| [Mars-CRM-Agent/OpenSkydive](https://github.com/Mars-CRM-Agent/OpenSkydive) | 通过意图描述委托后台操作。 | 13 | JavaScript | MIT | 2026-12-16 |
 | [sourabhsinha396/opendive](https://github.com/sourabhsinha396/opendive) | 可选本地模型的桌面助手。 | 12 | Rust | GPL-3.0 | 2026-12-16 |
 | [UllrAI/OpenSkydive](https://github.com/UllrAI/OpenSkydive) | 原生 Mac 语音与屏幕引导应用。 | 12 | Swift | Apache-2.0 | 2026-12-16 |
 | [the-ternellius/OPENDIVE](https://github.com/the-ternellius/OPENDIVE) | 在 Mac 上结合语音控制和字幕提示。 | 10 | Python | Apache-2.0 | 2026-12-15 |
 | [wr-web/openskydive](https://github.com/wr-web/openskydive) | 面向桌面应用的实时操作智能体。 | 10 | Python | Apache-2.0 | 2026-12-16 |
 | [ChenlizheMe/deepseek-open-skydive](https://github.com/ChenlizheMe/deepseek-open-skydive) | 用托盘助手控制桌面和浏览器。 | 9 | Python | — | 2026-12-16 |
 | [priyanshusta/ZEHEN](https://github.com/priyanshusta/ZEHEN) | 在 Windows 桌面助手中加入屏幕感知。 | 9 | Python | MIT | 2026-12-16 |
+| [pesach/Parachuting](https://github.com/pesach/Parachuting) | Windows 上的语音与视觉操作工具。 | 7 | Python | MIT | 2026-12-16 |
 | [mikilezen/arsidesk](https://github.com/mikilezen/arsidesk) | 面向 Windows 的电脑操作智能体。 | 6 | Python | MIT | 2026-12-15 |
 | [okyssta/opendive](https://github.com/okyssta/opendive) | 支持说话或打字操控桌面。 | 6 | Python | MIT | 2026-12-15 |
-| [pesach/Parachuting](https://github.com/pesach/Parachuting) | Windows 上的语音与视觉操作工具。 | 6 | Python | MIT | 2026-12-16 |
 | [falcons-eyes/open-skydive](https://github.com/falcons-eyes/open-skydive) | 探索用本地模型控制 Mac。 | 5 | Swift | MIT | 2026-12-16 |
 | [harsha7123/DeskPilot](https://github.com/harsha7123/DeskPilot) | 用 Claude 操作 Windows 应用。 | 4 | Python | MIT | 2026-12-16 |
 | [itcharge/SayDo](https://github.com/itcharge/SayDo) | 面向 macOS 的语音驱动助手。 | 4 | Swift | Apache-2.0 | 2026-12-16 |
 | [joshibhai13/F.R.I.D.A.Y](https://github.com/joshibhai13/F.R.I.D.A.Y) | 带浮动交互层的桌面与移动助手。 | 4 | Python | — | 2026-12-16 |
+| [Mosi-AI/SlimSkydive](https://github.com/Mosi-AI/SlimSkydive) | 用 Swift 实现 Mac 端屏幕操作。 | 4 | Swift | — | 2026-12-16 |
 | [BurdenOff/fluidAct](https://github.com/BurdenOff/fluidAct) | 个性化 Mac 语音助手。 | 3 | Swift | Apache-2.0 | 2026-12-16 |
 | [DhanushNehru/SpaceDive](https://github.com/DhanushNehru/SpaceDive) | 读取当前窗口并在设备上处理请求。 | 3 | Swift | MIT | 2026-12-16 |
 | [Freefall-Windows/Freefall-Windows](https://github.com/Freefall-Windows/Freefall-Windows) | 将桌面语音与画面交互移植到 Windows。 | 3 | Rust | MIT | 2026-12-15 |
@@ -219,7 +220,6 @@
 | [hasanyahsitr/opendive](https://github.com/hasanyahsitr/opendive) | 面向 Windows 和 Mac 的浮动语音助手。 | 3 | Python | MIT | 2026-12-16 |
 | [JordanDalton/wingsuit](https://github.com/JordanDalton/wingsuit) | 面向 Mac 的桌面交互复现。 | 3 | TypeScript | — | 2026-12-14 |
 | [kaanarici/computah-live](https://github.com/kaanarici/computah-live) | 在 Mac 上实验语音、屏幕指向与绘图。 | 3 | Rust | MIT | 2026-12-16 |
-| [Mosi-AI/SlimSkydive](https://github.com/Mosi-AI/SlimSkydive) | 用 Swift 实现 Mac 端屏幕操作。 | 3 | Swift | — | 2026-12-16 |
 | [nisbenz/skydive-clone](https://github.com/nisbenz/skydive-clone) | 可替换模型的桌面操作原型。 | 3 | TypeScript | — | 2026-12-15 |
 | [nishankk18/glide](https://github.com/nishankk18/glide) | Mac 语音与画面助手。 | 3 | Python | MIT | 2026-12-16 |
 | [PrabhashNandan78/winfall](https://github.com/PrabhashNandan78/winfall) | Windows 语音与画面交互。 | 3 | Python | MIT | 2026-12-15 |
@@ -318,6 +318,7 @@
 | [caoxing9/openskydive](https://github.com/caoxing9/openskydive) | 在 Mac 上以语音引导桌面操作。 | 0 | Swift | MIT | 2026-12-16 |
 | [cesalazar/divide](https://github.com/cesalazar/divide) | Linux 桌面语音控制。 | 0 | Python | — | 2026-12-16 |
 | [ceyhuncakir/OpenSkydive](https://github.com/ceyhuncakir/OpenSkydive) | 在本地将实时屏幕交给模型处理。 | 0 | Rust | — | 2026-12-15 |
+| [chadaramkarunakar16/handglide](https://github.com/chadaramkarunakar16/handglide) | 未复核 · Talk to your Windows computer and watch it happen. Open source, bring your own key. | 0 | TypeScript | MIT | 2026-12-16 |
 | [colabsolutionsllc/Sky](https://github.com/colabsolutionsllc/Sky) | 跨平台语音与屏幕交互。 | 0 | Python | MIT | 2026-12-16 |
 | [craftlab-ai/skycraft](https://github.com/craftlab-ai/skycraft) | 面向 Windows 和 Linux 的可打断原型。 | 0 | — | MIT | 2026-12-16 |
 | [crawfordxx/skywan](https://github.com/crawfordxx/skywan) | 扩展 Freefall 的 Mac 语音操作。 | 0 | Python | MIT | 2026-12-15 |
@@ -406,8 +407,9 @@
 | [vasu-devs/paraglide](https://github.com/vasu-devs/paraglide) | Linux 原生屏幕标注与语音交互。 | 0 | Python | MIT | 2026-12-15 |
 | [VIEViti/Viti-SkyBridge](https://github.com/VIEViti/Viti-SkyBridge) | Windows 上的早期实现。 | 0 | C# | MIT | 2026-12-14 |
 | [vindows/openskydive](https://github.com/vindows/openskydive) | Mac 本地桌面操作和实时语音交互。 | 0 | TypeScript | — | 2026-12-16 |
-| [vinghunter-blip/skydiveai](https://github.com/vinghunter-blip/skydiveai) | 基于 Open Skydive 的桌面助手，支持语音、文字和逐步确认。 | 0 | Swift | Apache-2.0 | 2026-12-16 |
+| [vinghunter-blip/skydiveai](https://github.com/vinghunter-blip/skydiveai) | 基于 Open Skydive 的桌面助手，支持语音、文字和逐步确认。 | 0 | JavaScript | Apache-2.0 | 2026-12-16 |
 | [w2112515/skydive-open](https://github.com/w2112515/skydive-open) | 面向 Linux 的纯视觉桌面自动化。 | 0 | Python | MIT | 2026-12-16 |
+| [webmatze/omadive](https://github.com/webmatze/omadive) | 未复核 · Omadive brings real-time voice control directly to Omarchy Linux | 0 | Python | — | 2026-12-16 |
 | [WilShi/canopy](https://github.com/WilShi/canopy) | 基于 Rust 的 Mac 交互实验。 | 0 | Rust | MIT | 2026-12-16 |
 | [XM-71-HOPE/openskydive](https://github.com/XM-71-HOPE/openskydive) | 跨平台实时桌面操作。 | 0 | — | Apache-2.0 | 2026-12-15 |
 | [yuchenwang3/open-skydive](https://github.com/yuchenwang3/open-skydive) | 结合屏幕截图和辅助功能树操作 Mac。 | 0 | Python | MIT | 2026-12-15 |
@@ -514,7 +516,7 @@
 
 | 项目 | 用途 | ★ | 语言 | 许可 | 最近推送 |
 | --- | --- | ---: | --- | --- | --- |
-| [leezhuuuuu/Skydive-Research](https://github.com/leezhuuuuu/Skydive-Research) | 分析流式桌面操作的架构，整理复现实验设计。 | 25 | — | MIT | 2026-12-15 |
+| [leezhuuuuu/Skydive-Research](https://github.com/leezhuuuuu/Skydive-Research) | 分析流式桌面操作的架构，整理复现实验设计。 | 26 | — | MIT | 2026-12-15 |
 | [aezizhu/skydive-reverse-engineering](https://github.com/aezizhu/skydive-reverse-engineering) | 独立撰写的 macOS 客户端实现分析。 | 1 | C | MIT | 2026-12-16 |
 | [anneheartrecord/skydive-eval](https://github.com/anneheartrecord/skydive-eval) | 精选 · 逐局记录游戏任务的提示词、操作表现与结果。 | 1 | Python | MIT | 2026-12-16 |
 | [ClementineY/inside-skydive](https://github.com/ClementineY/inside-skydive) | 对照两个 ChatGPT 版本整理客户端结构。 | 1 | HTML | — | 2026-12-15 |
