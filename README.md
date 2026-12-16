@@ -2,17 +2,17 @@
 
 按用途查找 [OpenAI Skydive](https://openai.com/index/meet-skydive/) 生态项目，从桌面语音控制到机器人仿真。
 
-**455** 个项目 · **12** 个分类 · **30** 个精选 · 快照 2026-12-16 UTC
+**457** 个项目 · **12** 个分类 · **30** 个精选 · 快照 2026-12-16 UTC
 
 [分类导航](#分类导航) · [许可与最近推送](INDEX.md) · [官方使用指南](https://help.openai.com/en/articles/20001745-using-skydive-on-your-mac)
 
-![455 个项目分布在 12 个分类，其中 30 个精选，更新于 2026-12-16](overview.svg)
+![457 个项目分布在 12 个分类，其中 30 个精选，更新于 2026-12-16](overview.svg)
 
 ## 分类导航
 
-- [机器人与仿真 · 24](#机器人与仿真)　/　[非官方客户端 · 7](#非官方客户端)　/　[调用与集成 · 21](#调用与集成)　/　[语音与无障碍 · 22](#语音与无障碍)
+- [机器人与仿真 · 25](#机器人与仿真)　/　[非官方客户端 · 7](#非官方客户端)　/　[调用与集成 · 21](#调用与集成)　/　[语音与无障碍 · 22](#语音与无障碍)
 - [远程控制 · 16](#远程控制)　/　[辅助工具 · 17](#辅助工具)　/　[桌面替代实现 · 242](#桌面替代实现)　/　[移动端替代实现 · 14](#移动端替代实现)
-- [同类能力插件 · 35](#同类能力插件)　/　[应用与工作流 · 14](#应用与工作流)　/　[评测与技术分析 · 17](#评测与技术分析)　/　[专题与案例库 · 26](#专题与案例库)
+- [同类能力插件 · 36](#同类能力插件)　/　[应用与工作流 · 14](#应用与工作流)　/　[评测与技术分析 · 17](#评测与技术分析)　/　[专题与案例库 · 26](#专题与案例库)
 
 每格一个项目，颜色表示主语言，◆ 表示精选。按图中从左到右、从上到下的顺序浏览下表，组内精选优先，再按星数排序。
 
@@ -22,7 +22,7 @@
 
 ## 机器人与仿真
 
-机器人任务、控制界面与演示环境 · **24** 个项目
+机器人任务、控制界面与演示环境 · **25** 个项目
 
 | 仓库 | 用途 | 主语言 | ★ |
 | --- | --- | --- | ---: |
@@ -30,20 +30,21 @@
 | ◆ [Liang-ZX/SkyDive-RUA-DexJoCo](https://github.com/Liang-ZX/SkyDive-RUA-DexJoCo) | 用屏幕观察和键盘动作探索 DexJoCo 灵巧手任务。 | 🟦 Python | 4 |
 | ◆ [Hooraydaydayup/skydive2robot](https://github.com/Hooraydaydayup/skydive2robot) | 在 RoboDojo 仿真中用三路相机和屏幕按钮操作 ARX X5 双臂。 | 🟦 Python | 2 |
 | ◆ [FBddcz/Embodied-RUA-Skydive](https://github.com/FBddcz/Embodied-RUA-Skydive) | 为 MuJoCo、LIBERO 和 DexJoCo 提供可换任务的机器人操作界面。 | 🟦 Python | 1 |
-| [DAGroup-PKU/PyRUA-Lean](https://github.com/DAGroup-PKU/PyRUA-Lean/tree/Skydive) · 待复查 | 在 Skydive 分支提供多相机机器人控制界面。 | 🟦 Python | 506 |
+| [DAGroup-PKU/PyRUA-Lean](https://github.com/DAGroup-PKU/PyRUA-Lean/tree/Skydive) | 在 Skydive 分支提供多相机机器人控制界面。 | 🟦 Python | 507 |
 | [swirl-uk/BiGym2](https://github.com/swirl-uk/BiGym2) | 在 BiGym 2 中用网页按钮操作仿真人形机器人。 | 🟦 Python | 96 |
 | [HexaFuture/SkyRUA](https://github.com/HexaFuture/SkyRUA) | 探索如何把电脑操作任务迁移到机器人操作。 | 🟦 Python | 14 |
 | [phy17/RoboSky](https://github.com/phy17/RoboSky) | 将流式多模态交互用于已有视觉语言动作策略。 | 🟦 Python | 14 |
-| [vegetabledogzy/robo-panda](https://github.com/vegetabledogzy/robo-panda) · 待复查 | 由 Awesome Skydive Robotics 收录的 Panda 并行网页操作基准。 | 🟩 JavaScript | 14 |
+| [vegetabledogzy/robo-panda](https://github.com/vegetabledogzy/robo-panda) | 由 Awesome Skydive Robotics 收录的 Panda 并行网页操作基准。 | 🟩 JavaScript | 14 |
 | [619lyz/skydive-in-robotics](https://github.com/619lyz/skydive-in-robotics) | 通过双视角视频和屏幕控件测试机械臂操作。 | 🟩 JavaScript | 11 |
-| [Intelligent-Interaction/RoboTenon](https://github.com/Intelligent-Interaction/RoboTenon/tree/main/extensions/robots/skydive_anything/galbot_g1) · 待复查 | 在 skydive\_anything 扩展中提供 Galbot G1 控制台。 | 🟦 Python | 6 |
+| [Intelligent-Interaction/RoboTenon](https://github.com/Intelligent-Interaction/RoboTenon/tree/main/extensions/robots/skydive_anything/galbot_g1) | 在 skydive\_anything 扩展中提供 Galbot G1 控制台。 | 🟦 Python | 6 |
 | [Roboparty/skydive-RUA](https://github.com/Roboparty/skydive-RUA) | 用可替换的视觉模块探索仿真机器人的异步控制。 | 🟦 Python | 4 |
 | [lllllllama/SkyGen](https://github.com/lllllllama/SkyGen) | 支持并行双臂示教采集，项目列出 Skydive 为灵感来源。 | 🟦 Python | 2 |
 | [by-luckk/skydive-robot-harness](https://github.com/by-luckk/skydive-robot-harness) | 为 RoboDojo 提供 Skydive 操作环境。 | 🟦 Python | 1 |
-| [gulucaptain/skydive-GUI](https://github.com/gulucaptain/skydive-GUI) · 待复查 | 用主相机、腕部相机和指尖触觉热图观察仿真抓放。 | 🟩 JavaScript | 1 |
+| [gulucaptain/skydive-GUI](https://github.com/gulucaptain/skydive-GUI) | 用主相机、腕部相机和指尖触觉热图观察仿真抓放。 | 🟩 JavaScript | 1 |
 | [monicaffy108-alt/skylive-so-arm101](https://github.com/monicaffy108-alt/skylive-so-arm101) | 面向 SO-ARM101 机械臂的网页控制界面。 | 🟦 Python | 1 |
 | [MuQY1818/Skydive-Robot-Use](https://github.com/MuQY1818/Skydive-Robot-Use) | 在 MuJoCo 中用 Panda 臂分拣方块或开微波炉门。 | 🟦 Python | 1 |
 | [Andrea010725/Skydive-CoDriver](https://github.com/Andrea010725/Skydive-CoDriver) | 在 CARLA 中探索全双工驾驶辅助。 | 🟦 Python | 0 |
+| [HaochengWang23/SkydiveLab](https://github.com/HaochengWang23/SkydiveLab) | 通过相机视图和仪器界面操作科学实验任务，提供 Skydive 演示和运行记录。 | 🟦 Python | 0 |
 | [Hu-xiao-max/robot\_skydive](https://github.com/Hu-xiao-max/robot_skydive) | 通过网页操作 MuJoCo 中的机械臂。 | 🟦 Python | 0 |
 | [jimmy-h16/skydive-robot-use-agent-interface](https://github.com/jimmy-h16/skydive-robot-use-agent-interface) | 带相机反馈和软件模拟器的机器人控制面板。 | 🟦 Python | 0 |
 | [jinjjm/graspdock](https://github.com/jinjjm/graspdock) | 在 MuJoCo 中尝试 G1 灵巧手或夹爪抓取。 | 🟦 Python | 0 |
@@ -191,7 +192,7 @@
 
 | 仓库 | 用途 | 主语言 | ★ |
 | --- | --- | --- | ---: |
-| ◆ [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | 通过语音和屏幕画面操作 Mac，可选择不同模型。与同名 Skydive 客户端是两个项目。 | 🟦 Python | 12,711 |
+| ◆ [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | 通过语音和屏幕画面操作 Mac，可选择不同模型。与同名 Skydive 客户端是两个项目。 | 🟦 Python | 12,735 |
 | ◆ [EschatiaLabs/localdive](https://github.com/EschatiaLabs/localdive) | 探索在本机完成语音、决策和电脑操作的工作流。 | 🟦 Python | 246 |
 | ◆ [TianyuCodings/NanoSkydive](https://github.com/TianyuCodings/NanoSkydive) | 用精简的视觉控制循环演示如何操作桌面、网页或机械臂。 | 🟦 Python | 109 |
 | [Anil-matcha/open-skydive](https://github.com/Anil-matcha/open-skydive) | 用语音或打字引导 Mac 执行任务。 | 🟦 Python | 3,707 |
@@ -284,7 +285,7 @@
 | [TinevimboMusingadi/Skydive-clone-](https://github.com/TinevimboMusingadi/Skydive-clone-) | 面向 Excalidraw 的交互原型。 | 🟦 Python | 0 |
 | [vasu-devs/paraglide](https://github.com/vasu-devs/paraglide) | Linux 原生屏幕标注与语音交互。 | 🟦 Python | 0 |
 | [w2112515/skydive-open](https://github.com/w2112515/skydive-open) | 面向 Linux 的纯视觉桌面自动化。 | 🟦 Python | 0 |
-| 未复核 · [webmatze/omadive](https://github.com/webmatze/omadive) | Omadive brings real-time voice control directly to Omarchy Linux | 🟦 Python | 0 |
+| [webmatze/omadive](https://github.com/webmatze/omadive) | 用语音管理 Omarchy Linux 的窗口与工作区，同时提供 MCP 服务。 | 🟦 Python | 0 |
 | [yuchenwang3/open-skydive](https://github.com/yuchenwang3/open-skydive) | 结合屏幕截图和辅助功能树操作 Mac。 | 🟦 Python | 0 |
 | [zhengguoguo58-max/AeroVision](https://github.com/zhengguoguo58-max/AeroVision) | 基于 Freefall 的 Windows 中文助手。 | 🟦 Python | 0 |
 
@@ -353,7 +354,7 @@
 
 | 仓库 | 用途 | 主语言 | ★ |
 | --- | --- | --- | ---: |
-| [lymvista/DeskDive](https://github.com/lymvista/DeskDive) | 轻量的跨平台 Rust 桌面助手。 | 🟨 Rust | 219 |
+| [lymvista/DeskDive](https://github.com/lymvista/DeskDive) | 轻量的跨平台 Rust 桌面助手。 | 🟨 Rust | 221 |
 | [weishuyue/SkydiveKit](https://github.com/weishuyue/SkydiveKit) | 用 Rust 与 Tauri 实验可打断的桌面交互。 | 🟨 Rust | 27 |
 | [Rikinshah787/open-skydive](https://github.com/Rikinshah787/open-skydive) | 结合语音和屏幕视频控制桌面。 | 🟨 Rust | 19 |
 | [sourabhsinha396/opendive](https://github.com/sourabhsinha396/opendive) | 可选本地模型的桌面助手。 | 🟨 Rust | 12 |
@@ -396,7 +397,7 @@
 
 | 仓库 | 用途 | 主语言 | ★ |
 | --- | --- | --- | ---: |
-| ◆ [saadkamal/opensky](https://github.com/saadkamal/opensky) | 在 macOS、Windows 和 Linux 上用文字或语音分派桌面任务。 | 🟩 JavaScript | 1,564 |
+| ◆ [saadkamal/opensky](https://github.com/saadkamal/opensky) | 在 macOS、Windows 和 Linux 上用文字或语音分派桌面任务。 | 🟩 JavaScript | 1,568 |
 | [Valen-Team/open-skydive](https://github.com/Valen-Team/open-skydive) | 支持跨平台屏幕标注、语音控制和操作确认。 | 🟩 JavaScript | 122 |
 | [BOT-HARI-01/opendive](https://github.com/BOT-HARI-01/opendive) | 在桌面端使用语音和屏幕画面交互。 | 🟩 TypeScript | 17 |
 | [Mars-CRM-Agent/OpenSkydive](https://github.com/Mars-CRM-Agent/OpenSkydive) | 通过意图描述委托后台操作。 | 🟩 JavaScript | 13 |
@@ -414,7 +415,7 @@
 | [Aadhihub/wingmate](https://github.com/Aadhihub/wingmate) | Windows 与 Mac 语音控制。 | 🟩 JavaScript | 0 |
 | [anilkumara9/opensky](https://github.com/anilkumara9/opensky) | OpenSky 桌面操作重建实验。 | 🟩 JavaScript | 0 |
 | [Bharyang/skydune](https://github.com/Bharyang/skydune) | 支持语音和文字的桌面操作。 | 🟩 JavaScript | 0 |
-| 未复核 · [chadaramkarunakar16/handglide](https://github.com/chadaramkarunakar16/handglide) | Talk to your Windows computer and watch it happen. Open source, bring your own key. | 🟩 TypeScript | 0 |
+| [chadaramkarunakar16/handglide](https://github.com/chadaramkarunakar16/handglide) | 在 Windows 上通过语音或文字操作电脑，可选择多种模型。 | 🟩 TypeScript | 0 |
 | [glidebridge-ai/glidebridge](https://github.com/glidebridge-ai/glidebridge) | Windows 桌面控制替代方案。 | 🟩 JavaScript | 0 |
 | [kishore-404-dotcom/skydive-win](https://github.com/kishore-404-dotcom/skydive-win) | Windows 实时语音和画面交互，结合控件定位和语音听写。 | 🟩 TypeScript | 0 |
 | [kuma-sannn/ScubaDive](https://github.com/kuma-sannn/ScubaDive) | 在 Windows 上使用实时语音和浏览器操作。 | 🟩 TypeScript | 0 |
@@ -481,7 +482,7 @@
 | [ALKYH/AIDE](https://github.com/ALKYH/AIDE) | 在移动助手中提供实验性手机操作模式。 | 🟪 Kotlin | 2 |
 | [akborana3/hermes-bridge](https://github.com/akborana3/hermes-bridge) | 面向 Android 的交互实现。 | 🟪 Kotlin | 1 |
 | [dxxd116/AndroidFly](https://github.com/dxxd116/AndroidFly) | 受 Skydive 启发的 Android 项目。 | 🟪 Kotlin | 1 |
-| [Panelv4/CRADEL](https://github.com/Panelv4/CRADEL) · 待复查 | Android 优先的多平台助手。 | 🟪 Kotlin | 1 |
+| [Panelv4/CRADEL](https://github.com/Panelv4/CRADEL) | Android 优先的多平台助手。 | 🟪 Kotlin | 1 |
 | [Ishaan-Gpt/arc-phone-agent](https://github.com/Ishaan-Gpt/arc-phone-agent) | 面向手机操作的交互智能体。 | 🟪 Kotlin | 0 |
 | [its-zain-dev/skydroid](https://github.com/its-zain-dev/skydroid) | 在 Android 设备上用模型驱动操作。 | 🟪 Kotlin | 0 |
 | [kalpanikp/Freefall-Android](https://github.com/kalpanikp/Freefall-Android) | 针对 Android 操作的语音助手。 | 🟪 Kotlin | 0 |
@@ -496,7 +497,7 @@
 
 ## 同类能力插件
 
-为其他智能体实现类似的桌面交互 · **35** 个项目
+为其他智能体实现类似的桌面交互 · **36** 个项目
 
 | 仓库 | 用途 | 主语言 | ★ |
 | --- | --- | --- | ---: |
@@ -511,6 +512,7 @@
 | [pithpusher/backdesk](https://github.com/pithpusher/backdesk) | 面向 Windows 后台操作的 MCP 服务。 | 🟪 C# | 1 |
 | [qiming520/ds-skydive](https://github.com/qiming520/ds-skydive) | 通过辅助功能树操作 Mac 的扩展。 | 🟧 Swift | 1 |
 | [Resova137/touchdown](https://github.com/Resova137/touchdown) | 提供 Windows 操作引擎、MCP 服务与技能。 | 🟦 Python | 1 |
+| [retro-labs/OpenSkydive](https://github.com/retro-labs/OpenSkydive) | 在屏幕上指示控件，逐步确认点击、输入与滚动，可连接 DSH、ACP 和 MCP。 | 🟨 Rust | 1 |
 | [57ggfk/open-skydive](https://github.com/57ggfk/open-skydive) | 通过技能和 MCP 暴露实时电脑操作。 | ⬜ — | 0 |
 | [Btt1996/bt-dive](https://github.com/Btt1996/bt-dive) | 为 Windows 上的 MCP 智能体提供可撤销的访问入口。 | 🟪 C# | 0 |
 | [caerdfasgrae/arisu-computer-use](https://github.com/caerdfasgrae/arisu-computer-use) | 面向 Antigravity 的 Windows 电脑操作插件。 | 🟦 Python | 0 |

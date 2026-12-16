@@ -1,19 +1,19 @@
 <svg xmlns="http://www.w3.org/2000/svg" xmlns:xlink="http://www.w3.org/1999/xlink" viewBox="0 0 1040 779" width="1040" height="779" font-family="Inter, Arial, Noto Sans CJK SC, PingFang SC, Microsoft YaHei, sans-serif">
-<title>Awesome Dive · 455 个项目的分类与语言分布</title>
+<title>Awesome Dive · 457 个项目的分类与语言分布</title>
 <desc>每格一个仓库，颜色表示主要语言，菱形标出精选。各分类中的格子按 README 顺序从左向右排列。</desc>
 <rect width="1040" height="779" rx="20" fill="#0d1c30"/>
 <text x="32" y="55" fill="#f1f6ff" font-size="35" font-weight="700" text-anchor="start">Awesome Dive</text>
-<text x="318" y="54" fill="#afc2db" font-size="23" font-weight="400" text-anchor="start">455 个项目 · 12 个分类</text>
+<text x="318" y="54" fill="#afc2db" font-size="23" font-weight="400" text-anchor="start">457 个项目 · 12 个分类</text>
 <text x="1008" y="52" fill="#afc2db" font-size="19" font-weight="400" text-anchor="end">2026-12-16   UTC</text>
 <rect x="32" y="83" width="15" height="15" rx="3" fill="#f1f6ff"/>
 <path d="M39.5 85l5.5 5.5-5.5 5.5-5.5-5.5Z" fill="#091728"/>
 <text x="57" y="98" fill="#f1f6ff" font-size="17" font-weight="700" text-anchor="start">精选 30</text>
 <rect x="176" y="83" width="15" height="15" rx="3" fill="#62b6ff"/>
-<text x="199" y="98" fill="#f1f6ff" font-size="17" font-weight="400" text-anchor="start">Python  158</text>
+<text x="199" y="98" fill="#f1f6ff" font-size="17" font-weight="400" text-anchor="start">Python  159</text>
 <rect x="318" y="83" width="15" height="15" rx="3" fill="#ff9069"/>
 <text x="341" y="98" fill="#f1f6ff" font-size="17" font-weight="400" text-anchor="start">Swift  89</text>
 <rect x="460" y="83" width="15" height="15" rx="3" fill="#ffda70"/>
-<text x="483" y="98" fill="#f1f6ff" font-size="17" font-weight="400" text-anchor="start">Rust  45</text>
+<text x="483" y="98" fill="#f1f6ff" font-size="17" font-weight="400" text-anchor="start">Rust  46</text>
 <rect x="602" y="83" width="15" height="15" rx="3" fill="#4addae"/>
 <text x="625" y="98" fill="#f1f6ff" font-size="17" font-weight="400" text-anchor="start">JS与TS  64</text>
 <rect x="744" y="83" width="15" height="15" rx="3" fill="#c0a0ff"/>
@@ -22,7 +22,7 @@
 <text x="909" y="98" fill="#f1f6ff" font-size="17" font-weight="400" text-anchor="start">未标注  43</text>
 <path d="M32 119h976" stroke="#253952"/>
 <text x="32" y="149" fill="#f1f6ff" font-size="20" font-weight="400" text-anchor="start">机器人与仿真</text>
-<text x="213" y="149" fill="#afc2db" font-size="20" font-weight="700" text-anchor="end">24</text>
+<text x="213" y="149" fill="#afc2db" font-size="20" font-weight="700" text-anchor="end">25</text>
 <a id="repo-1498183457" xlink:href="https://github.com/ShengqianChen/Skydive-Humanoid">
 <title>ShengqianChen/Skydive-Humanoid · Python · ★ 12 · 通过浏览器操控 MuJoCo 中的 Unitree G1，把饮料罐放入抽屉或移到指定位置。</title>
 <rect x="248" y="135" width="15" height="15" rx="3" fill="#62b6ff"/>
@@ -44,7 +44,7 @@
 <path d="M312.5 137l5.5 5.5-5.5 5.5-5.5-5.5Z" fill="#091728"/>
 </a>
 <a id="repo-1387065519" xlink:href="https://github.com/DAGroup-PKU/PyRUA-Lean/tree/Skydive">
-<title>DAGroup-PKU/PyRUA-Lean · Python · ★ 506 · 在 Skydive 分支提供多相机机器人控制界面。</title>
+<title>DAGroup-PKU/PyRUA-Lean · Python · ★ 507 · 在 Skydive 分支提供多相机机器人控制界面。</title>
 <rect x="324" y="135" width="15" height="15" rx="3" fill="#62b6ff"/>
 </a>
 <a id="repo-1410660064" xlink:href="https://github.com/swirl-uk/BiGym2">
@@ -99,29 +99,33 @@
 <title>Andrea010725/Skydive-CoDriver · Python · ★ 0 · 在 CARLA 中探索全双工驾驶辅助。</title>
 <rect x="571" y="135" width="15" height="15" rx="3" fill="#62b6ff"/>
 </a>
+<a id="repo-1498854071" xlink:href="https://github.com/HaochengWang23/SkydiveLab">
+<title>HaochengWang23/SkydiveLab · Python · ★ 0 · 通过相机视图和仪器界面操作科学实验任务，提供 Skydive 演示和运行记录。</title>
+<rect x="590" y="135" width="15" height="15" rx="3" fill="#62b6ff"/>
+</a>
 <a id="repo-1498143196" xlink:href="https://github.com/Hu-xiao-max/robot_skydive">
 <title>Hu-xiao-max/robot_skydive · Python · ★ 0 · 通过网页操作 MuJoCo 中的机械臂。</title>
-<rect x="590" y="135" width="15" height="15" rx="3" fill="#62b6ff"/>
+<rect x="609" y="135" width="15" height="15" rx="3" fill="#62b6ff"/>
 </a>
 <a id="repo-1497795729" xlink:href="https://github.com/jimmy-h16/skydive-robot-use-agent-interface">
 <title>jimmy-h16/skydive-robot-use-agent-interface · Python · ★ 0 · 带相机反馈和软件模拟器的机器人控制面板。</title>
-<rect x="609" y="135" width="15" height="15" rx="3" fill="#62b6ff"/>
+<rect x="628" y="135" width="15" height="15" rx="3" fill="#62b6ff"/>
 </a>
 <a id="repo-1498082412" xlink:href="https://github.com/jinjjm/graspdock">
 <title>jinjjm/graspdock · Python · ★ 0 · 在 MuJoCo 中尝试 G1 灵巧手或夹爪抓取。</title>
-<rect x="628" y="135" width="15" height="15" rx="3" fill="#62b6ff"/>
+<rect x="647" y="135" width="15" height="15" rx="3" fill="#62b6ff"/>
 </a>
 <a id="repo-1498720171" xlink:href="https://github.com/ryanrahman27/taku-live">
 <title>ryanrahman27/taku-live · Python · ★ 0 · 通过同一个面板给仿真 Taku 机器人分派技能。</title>
-<rect x="647" y="135" width="15" height="15" rx="3" fill="#62b6ff"/>
+<rect x="666" y="135" width="15" height="15" rx="3" fill="#62b6ff"/>
 </a>
 <a id="repo-1498416287" xlink:href="https://github.com/synsis/StreamRUA">
 <title>synsis/StreamRUA · Python · ★ 0 · 面向三维操作任务的流式机器人指令实验。</title>
-<rect x="666" y="135" width="15" height="15" rx="3" fill="#62b6ff"/>
+<rect x="685" y="135" width="15" height="15" rx="3" fill="#62b6ff"/>
 </a>
 <a id="repo-1497541240" xlink:href="https://github.com/tzhazuma/agentic-sim2real-repro">
 <title>tzhazuma/agentic-sim2real-repro · Python · ★ 0 · 提供离线机器人操作评测示例。</title>
-<rect x="685" y="135" width="15" height="15" rx="3" fill="#62b6ff"/>
+<rect x="704" y="135" width="15" height="15" rx="3" fill="#62b6ff"/>
 </a>
 <path d="M32 163h976" stroke="#253952"/>
 <text x="32" y="193" fill="#f1f6ff" font-size="20" font-weight="400" text-anchor="start">非官方客户端</text>
@@ -486,7 +490,7 @@
 <text x="32" y="413" fill="#f1f6ff" font-size="20" font-weight="400" text-anchor="start">桌面替代实现</text>
 <text x="213" y="413" fill="#afc2db" font-size="20" font-weight="700" text-anchor="end">242</text>
 <a id="repo-1497050842" xlink:href="https://github.com/walidboulanouar/freefall">
-<title>walidboulanouar/freefall · Python · ★ 12,711 · 通过语音和屏幕画面操作 Mac，可选择不同模型。与同名 Skydive 客户端是两个项目。</title>
+<title>walidboulanouar/freefall · Python · ★ 12,735 · 通过语音和屏幕画面操作 Mac，可选择不同模型。与同名 Skydive 客户端是两个项目。</title>
 <rect x="248" y="399" width="15" height="15" rx="3" fill="#62b6ff"/>
 <path d="M255.5 401l5.5 5.5-5.5 5.5-5.5-5.5Z" fill="#091728"/>
 </a>
@@ -861,7 +865,7 @@
 <rect x="476" y="437" width="15" height="15" rx="3" fill="#62b6ff"/>
 </a>
 <a id="repo-1498279199" xlink:href="https://github.com/webmatze/omadive">
-<title>webmatze/omadive · Python · ★ 0 · Omadive brings real-time voice control directly to Omarchy Linux</title>
+<title>webmatze/omadive · Python · ★ 0 · 用语音管理 Omarchy Linux 的窗口与工作区，同时提供 MCP 服务。</title>
 <rect x="495" y="437" width="15" height="15" rx="3" fill="#62b6ff"/>
 </a>
 <a id="repo-1498493880" xlink:href="https://github.com/yuchenwang3/open-skydive">
@@ -1081,7 +1085,7 @@
 <rect x="761" y="456" width="15" height="15" rx="3" fill="#ff9069"/>
 </a>
 <a id="repo-1497571407" xlink:href="https://github.com/lymvista/DeskDive">
-<title>lymvista/DeskDive · Rust · ★ 219 · 轻量的跨平台 Rust 桌面助手。</title>
+<title>lymvista/DeskDive · Rust · ★ 221 · 轻量的跨平台 Rust 桌面助手。</title>
 <rect x="780" y="456" width="15" height="15" rx="3" fill="#ffda70"/>
 </a>
 <a id="repo-1497857336" xlink:href="https://github.com/weishuyue/SkydiveKit">
@@ -1225,7 +1229,7 @@
 <rect x="685" y="475" width="15" height="15" rx="3" fill="#ffda70"/>
 </a>
 <a id="repo-1496974666" xlink:href="https://github.com/saadkamal/opensky">
-<title>saadkamal/opensky · JavaScript · ★ 1,564 · 在 macOS、Windows 和 Linux 上用文字或语音分派桌面任务。</title>
+<title>saadkamal/opensky · JavaScript · ★ 1,568 · 在 macOS、Windows 和 Linux 上用文字或语音分派桌面任务。</title>
 <rect x="704" y="475" width="15" height="15" rx="3" fill="#4addae"/>
 <path d="M711.5 477l5.5 5.5-5.5 5.5-5.5-5.5Z" fill="#091728"/>
 </a>
@@ -1298,7 +1302,7 @@
 <rect x="267" y="494" width="15" height="15" rx="3" fill="#4addae"/>
 </a>
 <a id="repo-1498991619" xlink:href="https://github.com/chadaramkarunakar16/handglide">
-<title>chadaramkarunakar16/handglide · TypeScript · ★ 0 · Talk to your Windows computer and watch it happen. Open source, bring your own key.</title>
+<title>chadaramkarunakar16/handglide · TypeScript · ★ 0 · 在 Windows 上通过语音或文字操作电脑，可选择多种模型。</title>
 <rect x="286" y="494" width="15" height="15" rx="3" fill="#4addae"/>
 </a>
 <a id="repo-1498839000" xlink:href="https://github.com/glidebridge-ai/glidebridge">
@@ -1519,7 +1523,7 @@
 </a>
 <path d="M32 585h976" stroke="#253952"/>
 <text x="32" y="615" fill="#f1f6ff" font-size="20" font-weight="400" text-anchor="start">同类能力插件</text>
-<text x="213" y="615" fill="#afc2db" font-size="20" font-weight="700" text-anchor="end">35</text>
+<text x="213" y="615" fill="#afc2db" font-size="20" font-weight="700" text-anchor="end">36</text>
 <a id="repo-1498742593" xlink:href="https://github.com/howtomakeaname/dsh-skydive">
 <title>howtomakeaname/dsh-skydive · JavaScript · ★ 2 · 在 DeepSeek Harness 中流式规划并批量执行桌面操作。</title>
 <rect x="248" y="601" width="15" height="15" rx="3" fill="#4addae"/>
@@ -1566,101 +1570,105 @@
 <title>Resova137/touchdown · Python · ★ 1 · 提供 Windows 操作引擎、MCP 服务与技能。</title>
 <rect x="438" y="601" width="15" height="15" rx="3" fill="#62b6ff"/>
 </a>
+<a id="repo-1497610652" xlink:href="https://github.com/retro-labs/OpenSkydive">
+<title>retro-labs/OpenSkydive · Rust · ★ 1 · 在屏幕上指示控件，逐步确认点击、输入与滚动，可连接 DSH、ACP 和 MCP。</title>
+<rect x="457" y="601" width="15" height="15" rx="3" fill="#ffda70"/>
+</a>
 <a id="repo-1497617441" xlink:href="https://github.com/57ggfk/open-skydive">
 <title>57ggfk/open-skydive · — · ★ 0 · 通过技能和 MCP 暴露实时电脑操作。</title>
-<rect x="457" y="601" width="15" height="15" rx="3" fill="#72849d"/>
+<rect x="476" y="601" width="15" height="15" rx="3" fill="#72849d"/>
 </a>
 <a id="repo-1498900996" xlink:href="https://github.com/Btt1996/bt-dive">
 <title>Btt1996/bt-dive · C# · ★ 0 · 为 Windows 上的 MCP 智能体提供可撤销的访问入口。</title>
-<rect x="476" y="601" width="15" height="15" rx="3" fill="#c0a0ff"/>
+<rect x="495" y="601" width="15" height="15" rx="3" fill="#c0a0ff"/>
 </a>
 <a id="repo-1470286122" xlink:href="https://github.com/caerdfasgrae/arisu-computer-use">
 <title>caerdfasgrae/arisu-computer-use · Python · ★ 0 · 面向 Antigravity 的 Windows 电脑操作插件。</title>
-<rect x="495" y="601" width="15" height="15" rx="3" fill="#62b6ff"/>
+<rect x="514" y="601" width="15" height="15" rx="3" fill="#62b6ff"/>
 </a>
 <a id="repo-1498554057" xlink:href="https://github.com/civen-cn/dsh-skydive">
 <title>civen-cn/dsh-skydive · JavaScript · ★ 0 · 带后台执行的语音插件。</title>
-<rect x="514" y="601" width="15" height="15" rx="3" fill="#4addae"/>
+<rect x="533" y="601" width="15" height="15" rx="3" fill="#4addae"/>
 </a>
 <a id="repo-1497859869" xlink:href="https://github.com/dongsheng123132/dsh-skydive-freefall">
 <title>dongsheng123132/dsh-skydive-freefall · Shell · ★ 0 · 为 DeepSeek Harness 增加桌面操作能力。</title>
-<rect x="533" y="601" width="15" height="15" rx="3" fill="#c0a0ff"/>
+<rect x="552" y="601" width="15" height="15" rx="3" fill="#c0a0ff"/>
 </a>
 <a id="repo-1497640681" xlink:href="https://github.com/DrNetzach/dshdive">
 <title>DrNetzach/dshdive · JavaScript · ★ 0 · DeepSeek Harness 桌面操作实验。</title>
-<rect x="552" y="601" width="15" height="15" rx="3" fill="#4addae"/>
+<rect x="571" y="601" width="15" height="15" rx="3" fill="#4addae"/>
 </a>
 <a id="repo-1497601236" xlink:href="https://github.com/fatihacan1/bellyflop">
 <title>fatihacan1/bellyflop · Rust · ★ 0 · 通过 MCP 让模型了解并操作 Windows 应用。</title>
-<rect x="571" y="601" width="15" height="15" rx="3" fill="#ffda70"/>
+<rect x="590" y="601" width="15" height="15" rx="3" fill="#ffda70"/>
 </a>
 <a id="repo-1497844648" xlink:href="https://github.com/GADCA/dsh-speakdive">
 <title>GADCA/dsh-speakdive · C# · ★ 0 · 含语音会话对照记录的扩展。</title>
-<rect x="590" y="601" width="15" height="15" rx="3" fill="#c0a0ff"/>
+<rect x="609" y="601" width="15" height="15" rx="3" fill="#c0a0ff"/>
 </a>
 <a id="repo-1498546282" xlink:href="https://github.com/KexinZhangResearch/dsh-plugin-deepdive">
 <title>KexinZhangResearch/dsh-plugin-deepdive · Swift · ★ 0 · 受 Freefall 和 Skydive 启发的控制插件。</title>
-<rect x="609" y="601" width="15" height="15" rx="3" fill="#ff9069"/>
+<rect x="628" y="601" width="15" height="15" rx="3" fill="#ff9069"/>
 </a>
 <a id="repo-1498606586" xlink:href="https://github.com/Kirakila7/dsh-skydive-lite">
 <title>Kirakila7/dsh-skydive-lite · JavaScript · ★ 0 · 带配套操作条、工具和技能的插件。</title>
-<rect x="628" y="601" width="15" height="15" rx="3" fill="#4addae"/>
+<rect x="647" y="601" width="15" height="15" rx="3" fill="#4addae"/>
 </a>
 <a id="repo-1496870253" xlink:href="https://github.com/krazyjakee/chutewire">
 <title>krazyjakee/chutewire · Rust · ★ 0 · 通过 MCP 单独观察 Linux 窗口，上游说明仍无法直接连接 Skydive。</title>
-<rect x="647" y="601" width="15" height="15" rx="3" fill="#ffda70"/>
+<rect x="666" y="601" width="15" height="15" rx="3" fill="#ffda70"/>
 </a>
 <a id="repo-1497759229" xlink:href="https://github.com/liuchang8877/dsh-plugin-sash-dexter">
 <title>liuchang8877/dsh-plugin-sash-dexter · Python · ★ 0 · 参考 Skydive 交互设计的桌面操作插件。</title>
-<rect x="666" y="601" width="15" height="15" rx="3" fill="#62b6ff"/>
+<rect x="685" y="601" width="15" height="15" rx="3" fill="#62b6ff"/>
 </a>
 <a id="repo-1498684432" xlink:href="https://github.com/LLYlab/LDCS">
 <title>LLYlab/LDCS · Python · ★ 0 · DeepSeek Harness 的语音操作原型。</title>
-<rect x="685" y="601" width="15" height="15" rx="3" fill="#62b6ff"/>
+<rect x="704" y="601" width="15" height="15" rx="3" fill="#62b6ff"/>
 </a>
 <a id="repo-1497957462" xlink:href="https://github.com/Mrkennyhungry/dsh-skydive">
 <title>Mrkennyhungry/dsh-skydive · Python · ★ 0 · DeepSeek Harness 的桌面交互扩展。</title>
-<rect x="704" y="601" width="15" height="15" rx="3" fill="#62b6ff"/>
+<rect x="723" y="601" width="15" height="15" rx="3" fill="#62b6ff"/>
 </a>
 <a id="repo-1495816838" xlink:href="https://github.com/nicochase/hermes-gemini-live-inline">
 <title>nicochase/hermes-gemini-live-inline · JavaScript · ★ 0 · 含可选桌面操作模式的语音插件。</title>
-<rect x="723" y="601" width="15" height="15" rx="3" fill="#4addae"/>
+<rect x="742" y="601" width="15" height="15" rx="3" fill="#4addae"/>
 </a>
 <a id="repo-1497949903" xlink:href="https://github.com/NithinSGowda/dsh-skyfall">
 <title>NithinSGowda/dsh-skyfall · JavaScript · ★ 0 · 面向 DeepSeek Harness 的实时语音会话。</title>
-<rect x="742" y="601" width="15" height="15" rx="3" fill="#4addae"/>
+<rect x="761" y="601" width="15" height="15" rx="3" fill="#4addae"/>
 </a>
 <a id="repo-1497314365" xlink:href="https://github.com/oceanz0312/dsh-skydive">
 <title>oceanz0312/dsh-skydive · HTML · ★ 0 · 持续视觉与低延迟桌面插件。</title>
-<rect x="761" y="601" width="15" height="15" rx="3" fill="#c0a0ff"/>
+<rect x="780" y="601" width="15" height="15" rx="3" fill="#c0a0ff"/>
 </a>
 <a id="repo-1497922703" xlink:href="https://github.com/rhinorescuejason-cpu/freefall-anywhere">
 <title>rhinorescuejason-cpu/freefall-anywhere · JavaScript · ★ 0 · 为 Freefall 提供 macOS 与 Windows 的 MCP 集成套件。</title>
-<rect x="780" y="601" width="15" height="15" rx="3" fill="#4addae"/>
+<rect x="799" y="601" width="15" height="15" rx="3" fill="#4addae"/>
 </a>
 <a id="repo-1498874612" xlink:href="https://github.com/seujung/agent-jarvis">
 <title>seujung/agent-jarvis · JavaScript · ★ 0 · 具有屏幕感知组件的智能体扩展。</title>
-<rect x="799" y="601" width="15" height="15" rx="3" fill="#4addae"/>
+<rect x="818" y="601" width="15" height="15" rx="3" fill="#4addae"/>
 </a>
 <a id="repo-1498759345" xlink:href="https://github.com/strangewrapping/dsh-skydive">
 <title>strangewrapping/dsh-skydive · TypeScript · ★ 0 · DeepSeek Harness 的伴随式桌面控制。</title>
-<rect x="818" y="601" width="15" height="15" rx="3" fill="#4addae"/>
+<rect x="837" y="601" width="15" height="15" rx="3" fill="#4addae"/>
 </a>
 <a id="repo-1498803174" xlink:href="https://github.com/SuperInstance/freefall-thor">
 <title>SuperInstance/freefall-thor · Python · ★ 0 · 结合 Freefall 的集成实验。</title>
-<rect x="837" y="601" width="15" height="15" rx="3" fill="#62b6ff"/>
+<rect x="856" y="601" width="15" height="15" rx="3" fill="#62b6ff"/>
 </a>
 <a id="repo-1497395928" xlink:href="https://github.com/thakshak/FlyHigh">
 <title>thakshak/FlyHigh · — · ★ 0 · 以 MCP 服务形式提供电脑操作工具。</title>
-<rect x="856" y="601" width="15" height="15" rx="3" fill="#72849d"/>
+<rect x="875" y="601" width="15" height="15" rx="3" fill="#72849d"/>
 </a>
 <a id="repo-1497554697" xlink:href="https://github.com/usersx/dsh-skydive">
 <title>usersx/dsh-skydive · JavaScript · ★ 0 · 支持打断的语音桌面交互插件。</title>
-<rect x="875" y="601" width="15" height="15" rx="3" fill="#4addae"/>
+<rect x="894" y="601" width="15" height="15" rx="3" fill="#4addae"/>
 </a>
 <a id="repo-1498982971" xlink:href="https://github.com/zkcpku/OpenWebSkydive">
 <title>zkcpku/OpenWebSkydive · TypeScript · ★ 0 · 通过 Chrome 扩展进行实时语音和视觉网页控制，提供 MCP 接口。</title>
-<rect x="894" y="601" width="15" height="15" rx="3" fill="#4addae"/>
+<rect x="913" y="601" width="15" height="15" rx="3" fill="#4addae"/>
 </a>
 <path d="M32 629h976" stroke="#253952"/>
 <text x="32" y="659" fill="#f1f6ff" font-size="20" font-weight="400" text-anchor="start">应用与工作流</text>

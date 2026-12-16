@@ -1,6 +1,6 @@
 # Awesome Dive
 
-**455** 个项目 · **12** 个分类 · **30** 个精选 · 快照 2026-12-16 UTC
+**457** 个项目 · **12** 个分类 · **30** 个精选 · 快照 2026-12-16 UTC
 
 [返回项目全景](README.md)
 
@@ -10,28 +10,29 @@
 
 ## 机器人与仿真
 
-机器人任务、控制界面与演示环境 · 24 个项目
+机器人任务、控制界面与演示环境 · 25 个项目
 
 | 项目 | 用途 | ★ | 语言 | 许可 | 最近推送 |
 | --- | --- | ---: | --- | --- | --- |
-| [DAGroup-PKU/PyRUA-Lean](https://github.com/DAGroup-PKU/PyRUA-Lean/tree/Skydive) · 待复查 | 在 Skydive 分支提供多相机机器人控制界面。 | 506 | Python | Apache-2.0 | 2026-12-16 |
+| [DAGroup-PKU/PyRUA-Lean](https://github.com/DAGroup-PKU/PyRUA-Lean/tree/Skydive) | 在 Skydive 分支提供多相机机器人控制界面。 | 507 | Python | Apache-2.0 | 2026-12-16 |
 | [swirl-uk/BiGym2](https://github.com/swirl-uk/BiGym2) | 在 BiGym 2 中用网页按钮操作仿真人形机器人。 | 96 | Python | Apache-2.0 | 2026-12-16 |
 | [HexaFuture/SkyRUA](https://github.com/HexaFuture/SkyRUA) | 探索如何把电脑操作任务迁移到机器人操作。 | 14 | Python | Apache-2.0 | 2026-12-16 |
 | [phy17/RoboSky](https://github.com/phy17/RoboSky) | 将流式多模态交互用于已有视觉语言动作策略。 | 14 | Python | — | 2026-12-16 |
-| [vegetabledogzy/robo-panda](https://github.com/vegetabledogzy/robo-panda) · 待复查 | 由 Awesome Skydive Robotics 收录的 Panda 并行网页操作基准。 | 14 | JavaScript | Apache-2.0 | 2026-12-16 |
+| [vegetabledogzy/robo-panda](https://github.com/vegetabledogzy/robo-panda) | 由 Awesome Skydive Robotics 收录的 Panda 并行网页操作基准。 | 14 | JavaScript | Apache-2.0 | 2026-12-16 |
 | [ShengqianChen/Skydive-Humanoid](https://github.com/ShengqianChen/Skydive-Humanoid) | 精选 · 通过浏览器操控 MuJoCo 中的 Unitree G1，把饮料罐放入抽屉或移到指定位置。 | 12 | Python | Apache-2.0 | 2026-12-15 |
 | [619lyz/skydive-in-robotics](https://github.com/619lyz/skydive-in-robotics) | 通过双视角视频和屏幕控件测试机械臂操作。 | 11 | JavaScript | MIT | 2026-12-15 |
-| [Intelligent-Interaction/RoboTenon](https://github.com/Intelligent-Interaction/RoboTenon/tree/main/extensions/robots/skydive_anything/galbot_g1) · 待复查 | 在 skydive\_anything 扩展中提供 Galbot G1 控制台。 | 6 | Python | — | 2026-12-16 |
+| [Intelligent-Interaction/RoboTenon](https://github.com/Intelligent-Interaction/RoboTenon/tree/main/extensions/robots/skydive_anything/galbot_g1) | 在 skydive\_anything 扩展中提供 Galbot G1 控制台。 | 6 | Python | — | 2026-12-16 |
 | [Liang-ZX/SkyDive-RUA-DexJoCo](https://github.com/Liang-ZX/SkyDive-RUA-DexJoCo) | 精选 · 用屏幕观察和键盘动作探索 DexJoCo 灵巧手任务。 | 4 | Python | MIT | 2026-12-15 |
 | [Roboparty/skydive-RUA](https://github.com/Roboparty/skydive-RUA) | 用可替换的视觉模块探索仿真机器人的异步控制。 | 4 | Python | GPL-3.0 | 2026-12-16 |
 | [Hooraydaydayup/skydive2robot](https://github.com/Hooraydaydayup/skydive2robot) | 精选 · 在 RoboDojo 仿真中用三路相机和屏幕按钮操作 ARX X5 双臂。 | 2 | Python | — | 2026-12-15 |
 | [lllllllama/SkyGen](https://github.com/lllllllama/SkyGen) | 支持并行双臂示教采集，项目列出 Skydive 为灵感来源。 | 2 | Python | — | 2026-12-16 |
 | [by-luckk/skydive-robot-harness](https://github.com/by-luckk/skydive-robot-harness) | 为 RoboDojo 提供 Skydive 操作环境。 | 1 | Python | MIT | 2026-12-16 |
 | [FBddcz/Embodied-RUA-Skydive](https://github.com/FBddcz/Embodied-RUA-Skydive) | 精选 · 为 MuJoCo、LIBERO 和 DexJoCo 提供可换任务的机器人操作界面。 | 1 | Python | MIT | 2026-12-15 |
-| [gulucaptain/skydive-GUI](https://github.com/gulucaptain/skydive-GUI) · 待复查 | 用主相机、腕部相机和指尖触觉热图观察仿真抓放。 | 1 | JavaScript | MIT | 2026-12-15 |
+| [gulucaptain/skydive-GUI](https://github.com/gulucaptain/skydive-GUI) | 用主相机、腕部相机和指尖触觉热图观察仿真抓放。 | 1 | JavaScript | MIT | 2026-12-15 |
 | [monicaffy108-alt/skylive-so-arm101](https://github.com/monicaffy108-alt/skylive-so-arm101) | 面向 SO-ARM101 机械臂的网页控制界面。 | 1 | Python | — | 2026-12-16 |
 | [MuQY1818/Skydive-Robot-Use](https://github.com/MuQY1818/Skydive-Robot-Use) | 在 MuJoCo 中用 Panda 臂分拣方块或开微波炉门。 | 1 | Python | Apache-2.0 | 2026-12-15 |
 | [Andrea010725/Skydive-CoDriver](https://github.com/Andrea010725/Skydive-CoDriver) | 在 CARLA 中探索全双工驾驶辅助。 | 0 | Python | MIT | 2026-12-16 |
+| [HaochengWang23/SkydiveLab](https://github.com/HaochengWang23/SkydiveLab) | 通过相机视图和仪器界面操作科学实验任务，提供 Skydive 演示和运行记录。 | 0 | Python | MIT | 2026-12-16 |
 | [Hu-xiao-max/robot\_skydive](https://github.com/Hu-xiao-max/robot_skydive) | 通过网页操作 MuJoCo 中的机械臂。 | 0 | Python | — | 2026-12-15 |
 | [jimmy-h16/skydive-robot-use-agent-interface](https://github.com/jimmy-h16/skydive-robot-use-agent-interface) | 带相机反馈和软件模拟器的机器人控制面板。 | 0 | Python | — | 2026-12-15 |
 | [jinjjm/graspdock](https://github.com/jinjjm/graspdock) | 在 MuJoCo 中尝试 G1 灵巧手或夹爪抓取。 | 0 | Python | — | 2026-12-16 |
@@ -175,13 +176,13 @@
 
 | 项目 | 用途 | ★ | 语言 | 许可 | 最近推送 |
 | --- | --- | ---: | --- | --- | --- |
-| [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | 精选 · 通过语音和屏幕画面操作 Mac，可选择不同模型。与同名 Skydive 客户端是两个项目。 | 12,711 | Python | MIT | 2026-12-16 |
+| [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | 精选 · 通过语音和屏幕画面操作 Mac，可选择不同模型。与同名 Skydive 客户端是两个项目。 | 12,735 | Python | MIT | 2026-12-16 |
 | [Anil-matcha/open-skydive](https://github.com/Anil-matcha/open-skydive) | 用语音或打字引导 Mac 执行任务。 | 3,707 | Python | MIT | 2026-12-16 |
-| [saadkamal/opensky](https://github.com/saadkamal/opensky) | 精选 · 在 macOS、Windows 和 Linux 上用文字或语音分派桌面任务。 | 1,564 | JavaScript | MIT | 2026-12-16 |
+| [saadkamal/opensky](https://github.com/saadkamal/opensky) | 精选 · 在 macOS、Windows 和 Linux 上用文字或语音分派桌面任务。 | 1,568 | JavaScript | MIT | 2026-12-16 |
 | [milind-soni/tiptour-macos](https://github.com/milind-soni/tiptour-macos) | 为 macOS 提供实时语音控制。 | 770 | Swift | — | 2026-12-15 |
 | [icodehq/icode-dive](https://github.com/icodehq/icode-dive) | 在同一个语音入口使用桌面工具和编程助手。 | 463 | Go | Apache-2.0 | 2026-12-16 |
 | [EschatiaLabs/localdive](https://github.com/EschatiaLabs/localdive) | 精选 · 探索在本机完成语音、决策和电脑操作的工作流。 | 246 | Python | Apache-2.0 | 2026-12-16 |
-| [lymvista/DeskDive](https://github.com/lymvista/DeskDive) | 轻量的跨平台 Rust 桌面助手。 | 219 | Rust | Apache-2.0 | 2026-12-16 |
+| [lymvista/DeskDive](https://github.com/lymvista/DeskDive) | 轻量的跨平台 Rust 桌面助手。 | 221 | Rust | Apache-2.0 | 2026-12-16 |
 | [Valen-Team/open-skydive](https://github.com/Valen-Team/open-skydive) | 支持跨平台屏幕标注、语音控制和操作确认。 | 122 | JavaScript | Apache-2.0 | 2026-12-16 |
 | [Steelman-Labs/open-skydive](https://github.com/Steelman-Labs/open-skydive) | 在 Mac 上将语音转成文字，再由助手规划并执行鼠标动作。 | 115 | Python | Apache-2.0 | 2026-12-15 |
 | [zicojiao/opendive](https://github.com/zicojiao/opendive) | macOS 上的独立实现。 | 110 | Swift | MIT | 2026-12-15 |
@@ -318,7 +319,7 @@
 | [caoxing9/openskydive](https://github.com/caoxing9/openskydive) | 在 Mac 上以语音引导桌面操作。 | 0 | Swift | MIT | 2026-12-16 |
 | [cesalazar/divide](https://github.com/cesalazar/divide) | Linux 桌面语音控制。 | 0 | Python | — | 2026-12-16 |
 | [ceyhuncakir/OpenSkydive](https://github.com/ceyhuncakir/OpenSkydive) | 在本地将实时屏幕交给模型处理。 | 0 | Rust | — | 2026-12-15 |
-| [chadaramkarunakar16/handglide](https://github.com/chadaramkarunakar16/handglide) | 未复核 · Talk to your Windows computer and watch it happen. Open source, bring your own key. | 0 | TypeScript | MIT | 2026-12-16 |
+| [chadaramkarunakar16/handglide](https://github.com/chadaramkarunakar16/handglide) | 在 Windows 上通过语音或文字操作电脑，可选择多种模型。 | 0 | TypeScript | MIT | 2026-12-16 |
 | [colabsolutionsllc/Sky](https://github.com/colabsolutionsllc/Sky) | 跨平台语音与屏幕交互。 | 0 | Python | MIT | 2026-12-16 |
 | [craftlab-ai/skycraft](https://github.com/craftlab-ai/skycraft) | 面向 Windows 和 Linux 的可打断原型。 | 0 | — | MIT | 2026-12-16 |
 | [crawfordxx/skywan](https://github.com/crawfordxx/skywan) | 扩展 Freefall 的 Mac 语音操作。 | 0 | Python | MIT | 2026-12-15 |
@@ -409,7 +410,7 @@
 | [vindows/openskydive](https://github.com/vindows/openskydive) | Mac 本地桌面操作和实时语音交互。 | 0 | TypeScript | — | 2026-12-16 |
 | [vinghunter-blip/skydiveai](https://github.com/vinghunter-blip/skydiveai) | 基于 Open Skydive 的桌面助手，支持语音、文字和逐步确认。 | 0 | JavaScript | Apache-2.0 | 2026-12-16 |
 | [w2112515/skydive-open](https://github.com/w2112515/skydive-open) | 面向 Linux 的纯视觉桌面自动化。 | 0 | Python | MIT | 2026-12-16 |
-| [webmatze/omadive](https://github.com/webmatze/omadive) | 未复核 · Omadive brings real-time voice control directly to Omarchy Linux | 0 | Python | — | 2026-12-16 |
+| [webmatze/omadive](https://github.com/webmatze/omadive) | 用语音管理 Omarchy Linux 的窗口与工作区，同时提供 MCP 服务。 | 0 | Python | — | 2026-12-16 |
 | [WilShi/canopy](https://github.com/WilShi/canopy) | 基于 Rust 的 Mac 交互实验。 | 0 | Rust | MIT | 2026-12-16 |
 | [XM-71-HOPE/openskydive](https://github.com/XM-71-HOPE/openskydive) | 跨平台实时桌面操作。 | 0 | — | Apache-2.0 | 2026-12-15 |
 | [yuchenwang3/open-skydive](https://github.com/yuchenwang3/open-skydive) | 结合屏幕截图和辅助功能树操作 Mac。 | 0 | Python | MIT | 2026-12-15 |
@@ -430,7 +431,7 @@
 | [akborana3/hermes-bridge](https://github.com/akborana3/hermes-bridge) | 面向 Android 的交互实现。 | 1 | Kotlin | — | 2026-12-16 |
 | [dxxd116/AndroidFly](https://github.com/dxxd116/AndroidFly) | 受 Skydive 启发的 Android 项目。 | 1 | Kotlin | MIT | 2026-12-16 |
 | [Manishkumarsingh41/action-android](https://github.com/Manishkumarsingh41/action-android) | 精选 · 用语音和屏幕感知直接操作 Android 应用。 | 1 | Kotlin | MIT | 2026-12-16 |
-| [Panelv4/CRADEL](https://github.com/Panelv4/CRADEL) · 待复查 | Android 优先的多平台助手。 | 1 | Kotlin | — | 2026-12-16 |
+| [Panelv4/CRADEL](https://github.com/Panelv4/CRADEL) | Android 优先的多平台助手。 | 1 | Kotlin | — | 2026-12-16 |
 | [Ishaan-Gpt/arc-phone-agent](https://github.com/Ishaan-Gpt/arc-phone-agent) | 面向手机操作的交互智能体。 | 0 | Kotlin | MIT | 2026-12-15 |
 | [its-zain-dev/skydroid](https://github.com/its-zain-dev/skydroid) | 在 Android 设备上用模型驱动操作。 | 0 | Kotlin | — | 2026-12-16 |
 | [kalpanikp/Freefall-Android](https://github.com/kalpanikp/Freefall-Android) | 针对 Android 操作的语音助手。 | 0 | Kotlin | — | 2026-12-16 |
@@ -445,7 +446,7 @@
 
 ## 同类能力插件
 
-为其他智能体实现类似的桌面交互 · 35 个项目
+为其他智能体实现类似的桌面交互 · 36 个项目
 
 | 项目 | 用途 | ★ | 语言 | 许可 | 最近推送 |
 | --- | --- | ---: | --- | --- | --- |
@@ -459,6 +460,7 @@
 | [pithpusher/backdesk](https://github.com/pithpusher/backdesk) | 面向 Windows 后台操作的 MCP 服务。 | 1 | C# | Apache-2.0 | 2026-12-15 |
 | [qiming520/ds-skydive](https://github.com/qiming520/ds-skydive) | 通过辅助功能树操作 Mac 的扩展。 | 1 | Swift | MIT | 2026-12-16 |
 | [Resova137/touchdown](https://github.com/Resova137/touchdown) | 提供 Windows 操作引擎、MCP 服务与技能。 | 1 | Python | MIT | 2026-12-16 |
+| [retro-labs/OpenSkydive](https://github.com/retro-labs/OpenSkydive) | 在屏幕上指示控件，逐步确认点击、输入与滚动，可连接 DSH、ACP 和 MCP。 | 1 | Rust | GPL-3.0 | 2026-12-16 |
 | [57ggfk/open-skydive](https://github.com/57ggfk/open-skydive) | 通过技能和 MCP 暴露实时电脑操作。 | 0 | — | Apache-2.0 | 2026-12-16 |
 | [Btt1996/bt-dive](https://github.com/Btt1996/bt-dive) | 为 Windows 上的 MCP 智能体提供可撤销的访问入口。 | 0 | C# | — | 2026-12-16 |
 | [caerdfasgrae/arisu-computer-use](https://github.com/caerdfasgrae/arisu-computer-use) | 面向 Antigravity 的 Windows 电脑操作插件。 | 0 | Python | MIT | 2026-12-15 |
