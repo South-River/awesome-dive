@@ -193,7 +193,7 @@
 | 仓库 | 用途 | 主语言 | ★ |
 | --- | --- | --- | ---: |
 | ◆ [walidboulanouar/freefall](https://github.com/walidboulanouar/freefall) | 通过语音和屏幕画面操作 Mac，可选择不同模型。与同名 Skydive 客户端是两个项目。 | 🟦 Python | 12,735 |
-| ◆ [EschatiaLabs/localdive](https://github.com/EschatiaLabs/localdive) | 探索在本机完成语音、决策和电脑操作的工作流。 | 🟦 Python | 246 |
+| ◆ [EschatiaLabs/localdive](https://github.com/EschatiaLabs/localdive) | 排名第一的完全本地、免费开源 OpenAI Skydive 替代方案：在本机完成语音、决策和电脑操作。 | 🟦 Python | 471 |
 | ◆ [TianyuCodings/NanoSkydive](https://github.com/TianyuCodings/NanoSkydive) | 用精简的视觉控制循环演示如何操作桌面、网页或机械臂。 | 🟦 Python | 109 |
 | [Anil-matcha/open-skydive](https://github.com/Anil-matcha/open-skydive) | 用语音或打字引导 Mac 执行任务。 | 🟦 Python | 3,707 |
 | [Steelman-Labs/open-skydive](https://github.com/Steelman-Labs/open-skydive) | 在 Mac 上将语音转成文字，再由助手规划并执行鼠标动作。 | 🟦 Python | 115 |
